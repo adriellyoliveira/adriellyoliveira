@@ -19,25 +19,26 @@
   <li>Conquistar minha primeira oportunidade na área de tecnologia.</li>
 </ul>
 
-<h2>Tecnologias e ferramentas</h2>
+<h2 align="center">Tecnologias e ferramentas</h2>
 
-<p><strong>Front-end</strong></p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML, CSS e JavaScript">
-</p>
-
-<p><strong>Back-end e banco de dados</strong></p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,mysql&theme=dark" alt="Node.js e MySQL">
-</p>
-
-<p><strong>Design</strong></p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma">
-</p>
+<table align="center">
+  <tr>
+    <th>Front-end</th>
+    <th>Back-end e banco de dados</th>
+    <th>Design</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML, CSS e JavaScript">
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=nodejs,mysql&theme=dark" alt="Node.js e MySQL">
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma">
+    </td>
+  </tr>
+</table>
 
 <h2>Além do código</h2>
 <p>
