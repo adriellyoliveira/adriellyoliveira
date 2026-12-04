@@ -1,32 +1,52 @@
 <h1 align="center"> Adrielly Araujo </h1>
 
-<p align="center"> Estudante de Sistemas para Internet no Senac, focada em Desenvolvimento Web e em formação para me tornar UI/UX Designer. </p>
+<p align="center"> Estudante de Sistemas para Internet | UI/UX Design | Desenvolvimento Web </p>
 
 <hr>
 
-<h2>Sobre Mim</h2>
+<h2>Sobre mim</h2>
 
-<p>Tenho interesse em criar interfaces modernas, intuitivas e bem estruturadas, unindo design e tecnologia para construir boas experiências digitais.</p>
-<p>Atualmente estou desenvolvendo minhas habilidades e construindo a base para minha carreira na área de tecnologia.</p>
+<p>Sou estudante de Tecnologia em Sistemas para Internet no Senac São Paulo, com interesse em UI/UX Design e Desenvolvimento Web.</p>
+
+<p>Gosto de unir criatividade, design e tecnologia para desenvolver interfaces modernas, intuitivas e funcionais. Atualmente, estou aprimorando minhas habilidades e construindo projetos para evoluir profissionalmente na área.</p>
 
 <h2>Objetivos</h2>
 
 <ul>
-  <li>Me tornar uma UI/UX Designer profissional </li>
-  <li>Criar projetos modernos e bem estruturados</li>
-  <li>Conseguir minha primeira oportunidade na área</li>
-  <li>Evoluir constantemente como desenvolvedora e designer</li>
+  <li>Me desenvolver profissionalmente como UI/UX Designer.</li>
+  <li>Aprimorar minhas habilidades em Desenvolvimento Front-end.</li>
+  <li>Criar projetos com foco em usabilidade e experiência do usuário.</li>
+  <li>Conquistar minha primeira oportunidade na área de tecnologia.</li>
 </ul>
 
-<h2>Tecnologias que estou aprendendo</h2>
+<h2>Tecnologias e ferramentas</h2>
 
-![HTML](https://img.shields.io/badge/HTML-5-orange)
-![CSS](https://img.shields.io/badge/CSS-3-blue)
-![JavaScript](https://img.shields.io/badge/JavaScript-learning-yellow)
-![Figma](https://img.shields.io/badge/Figma-UI%2FUX-purple)
+<p><strong>Front-end</strong></p>
 
-<h2>Curiosidades</h2>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML, CSS e JavaScript">
+</p>
+
+<p><strong>Back-end e banco de dados</strong></p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,mysql&theme=dark" alt="Node.js e MySQL">
+</p>
+
+<p><strong>Design</strong></p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma">
+</p>
+
+<h2>Além do código</h2>
 <p>
 🎮 The Last of Us e Life Is Strange | 🎧 Dreamcatcher, ENHYPEN e Avril Lavigne | 🎸 Interesse em tocar guitarra | 🏠 Amo ficar em casa
+</p>
+
+<p align="center">
+  <i>"When you're lost in the darkness, look for the light."</i>
+  <br>
+  <strong>— The Last of Us</strong>
 </p>
 
