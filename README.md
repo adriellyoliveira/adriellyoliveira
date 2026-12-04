@@ -42,7 +42,7 @@
 
 <h2>Além do código</h2>
 <p>
-🎮 The Last of Us e Life Is Strange | 🎧 Dreamcatcher, ENHYPEN e Avril Lavigne | 🎸 Interesse em tocar guitarra | 🏠 Amo ficar em casa
+🎮 The Last of Us e Life Is Strange | 🎧 Dreamcatcher, ENHYPEN e Avril Lavigne | 🎸 Interesse em tocar guitarra | 🏠 Prefiro um bom dia em casa
 </p>
 
 <p align="center">
